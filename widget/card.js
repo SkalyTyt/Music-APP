@@ -2,19 +2,21 @@ import { Title, Artist, Duration, Cover } from "../shared/ui/ui"
 import cover  from '../public/cover.jpg'
 import style from './card.module.css'
 
-export const Card = () =>{
+export const Card = (track) =>{
+    const {id, src, preview, duration, title, artist} = track
+
     return(
         <div className={style.main}>
             <div className={style.naming}>
-                <Cover src={cover}/>
+                <Cover src={preview}/>
                 <div>
-                    <Title children="Название"/>
-                    <Artist artist="Артист"/>
+                    <Title children={title}/>
+                    <Artist artist={artist}/>
                     
                 </div>
             </div>
             <div>
-                <Duration duration="Длительность"/>
+                <Duration duration={duration}/>
             </div>
         </div>
     )
