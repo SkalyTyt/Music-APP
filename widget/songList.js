@@ -4,7 +4,7 @@ import { Card } from './card'
 
 export const Songlist = () =>{
     return(
-        <div>
+        <div className={styles.tracklist}>
             {tracksList.map((track) =>{
                 return(
                     <Card key = {track.id} {...track} />

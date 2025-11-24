@@ -13,3 +13,9 @@
     align-items: center;
     gap: 12px;
 }
+
+.reaction{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
