@@ -2,8 +2,7 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    width: 100%;
-    background-color: #f1f1f1;
+    background-color: #FFFFFF;
     padding: 9px 16px;
     border-radius: 10px;
 }
@@ -18,4 +17,10 @@
     display: flex;
     align-items: center;
     gap: 15px;
+}
+
+.reaction_2{
+    display: flex;
+    align-items: center;
+    
 }
