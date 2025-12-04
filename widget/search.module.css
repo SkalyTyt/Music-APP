@@ -4,11 +4,10 @@
     border: 0;
     border-radius: 13px;
     display: flex;
-    margin-left: 435px;
-    margin-top: 20px;
     padding: 20px;
     font-size: 20px;
     padding-left: 20px;
+    margin-top: 27px;
 }
 
 .search::placeholder{

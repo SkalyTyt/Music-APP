@@ -5,7 +5,8 @@ import { Songlist } from "../../widget/songList";
 import { Search } from "../../widget/search";
 import { useState } from "react";
 import tracksList from "./assets/tracksList";
-
+import { Active } from "../../widget/activated";
+import { Footer } from "../../widget/footer";
 
 const RunQuery = (query) =>{
   if(!query){
@@ -31,9 +32,12 @@ export default function Home() {
     <div className={styles.page}>
       <main className={styles.main}>
         <Header />
+        <div className={styles.another}>
         <Search func={handleChange}/>
         <Songlist songs={songs}/>
-        <Header />
+        </div>
+        <Active />
+        <Footer />
       </main>
     </div>
   );

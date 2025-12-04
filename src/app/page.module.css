@@ -92,6 +92,12 @@ a.secondary {
   border-color: var(--button-secondary-border);
 }
 
+.another{
+  display: flex;
+  flex-direction: column;
+  margin-left: 420px;
+}
+
 /* Enable hover only on non-touch devices */
 @media (hover: hover) and (pointer: fine) {
   a.primary:hover {

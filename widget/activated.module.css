@@ -1,0 +1,51 @@
+.main{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #ffffff;
+    padding: 9px 16px;
+    border-radius: 10px;
+    width: 1035px;
+    height: 70px;
+    margin-left: 420px;
+    color: black;
+    margin-bottom: 19px;
+
+}
+
+.naming{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.reaction{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 14px;
+}
+
+.reaction_2{
+    display: flex;
+    align-items: center;
+
+}
+
+.reaction_3{
+    display: flex;
+    align-items: center;
+    margin-left: -415px;
+}
+
+.reaction_4{
+    display: flex;
+    align-items: center;
+    margin-left: -450px;
+}
+
+.reaction_5{
+    display: flex;
+    align-items: center;
+    margin-left: -370px;
+}

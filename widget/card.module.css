@@ -2,9 +2,14 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background-color: #FFFFFF;
+    background-color: #F1F1F1;
     padding: 9px 16px;
     border-radius: 10px;
+}
+
+.main:hover{
+    transform: scale(1.02);
+    background-color: yellow;
 }
 
 .naming{
